@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AnomalyVision RCA - Image Anomaly Detection & Root Cause Agent</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23338ced'/%3E%3Ccircle cx='12' cy='12' r='5' fill='none' stroke='white' stroke-width='2'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round">
+        <circle class="r-ring" cx="12" cy="12" r="8.5" stroke="#6cccff" stroke-width="1.6" stroke-dasharray="4 2.6"/>
+        <path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4" stroke="#eaf6ff" stroke-width="1.8"/>
+        <circle class="r-dot" cx="12" cy="12" r="2.4" fill="#2bffd5"/></svg></div>
+      <div><div class="brand-name">AnomalyVision</div><div class="brand-sub">Root Cause Agent</div></div>
+    </div>
+    <nav class="nav" id="nav" aria-label="Pages">
+      <button data-page="dashboard"><span data-icon="dashboard"></span>Dashboard</button>
+      <button data-page="inspect"><span data-icon="scan"></span>Inspect image</button>
+      <button data-page="add"><span data-icon="upload"></span>Add product</button>
+      <button data-page="data"><span data-icon="db"></span>Trained products</button>
+      <button data-page="history"><span data-icon="history"></span>Defect history</button>
+      <button data-page="architecture"><span data-icon="branch"></span>How it works</button>
+    </nav>
+    <div class="sys" id="sys">
+      <div class="sys-row"><span>Status</span><span id="sys-status"><i class="dot"></i>Connecting…</span></div>
+      <div class="sys-row"><span>Device</span><span id="sys-device">-</span></div>
+      <div class="sys-row"><span>Models</span><span id="sys-models">-</span></div>
+      <div class="sys-row"><span>Workflow</span><span id="sys-workflow">-</span></div>
+      <div class="sys-row"><span>Database</span><span id="sys-db">-</span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section id="page-dashboard" class="page"></section>
+    <section id="page-inspect" class="page hidden"></section>
+    <section id="page-history" class="page hidden"></section>
+    <section id="page-add" class="page hidden"></section>
+    <section id="page-data" class="page hidden"></section>
+    <section id="page-architecture" class="page hidden"></section>
+  </main>
+</div>
+
+<div class="drawer-bg" id="drawer-bg"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+  <div class="drawer-head"><h2 id="drawer-title" style="margin:0;font-size:18px">Inspection</h2><button class="btn ghost" id="drawer-close"><span data-icon="x"></span>Close</button></div>
+  <div id="drawer-body"></div>
+</aside>
+<div class="tooltip" id="tooltip"></div>
+<div class="toast" id="toast"></div>
+
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
