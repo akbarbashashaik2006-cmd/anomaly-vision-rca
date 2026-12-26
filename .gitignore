@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# local settings
+.env
+
+# large / generated - not source code
+datasets/
+weights/
+data/
+models/
+sample_images/
+*.log
