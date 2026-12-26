@@ -1,0 +1,37 @@
+label,name,dataset,license,user_added,train_normal,test_normal,test_defective,defect_types,image_auroc,pixel_auroc,accuracy,recall,false_alarm_rate,defect_type_accuracy
+Glass bottle,bottle,MVTec AD,CC BY-NC-SA 4.0,False,209,20,63,broken_large:20 broken_small:22 contamination:21,1.0,0.9843,1.0,1.0,0.0,0.7188
+BTAD product 01 (textured body),btad_01,BTAD,CC BY-SA 4.0,False,340,21,49,defective:49,0.9961,0.9713,0.9444,0.92,0.0,
+BTAD product 02 (surface),btad_02,BTAD,CC BY-SA 4.0,False,339,30,200,defective:200,0.8742,0.9592,0.8261,0.87,0.4667,
+BTAD product 03 (surface),btad_03,BTAD,CC BY-SA 4.0,False,400,400,41,defective:41,0.9999,0.9953,0.991,0.9048,0.0,
+Power cable (3-core),cable,MVTec AD,CC BY-NC-SA 4.0,False,224,58,92,bent_wire:13 cable_swap:12 combined:11 cut_inner_insulation:14 cut_outer_insulation:10 missing_cable:12 missing_wire:10 poke_insulation:10,0.9846,0.9822,0.9211,0.8936,0.0345,0.7872
+Pharma capsule,capsule,MVTec AD,CC BY-NC-SA 4.0,False,219,23,109,crack:23 faulty_imprint:22 poke:21 scratch:23 squeeze:20,0.986,0.9902,0.9412,0.9643,0.1667,0.7321
+Carpet textile,carpet,MVTec AD,CC BY-NC-SA 4.0,False,280,28,89,color:19 cut:17 hole:17 metal_contamination:17 thread:19,0.9843,0.9902,0.9344,0.9574,0.1429,0.8298
+Metal mesh grid,grid,MVTec AD,CC BY-NC-SA 4.0,False,264,21,57,bent:12 broken:12 glue:11 metal_contamination:11 thread:11,0.9699,0.9814,0.9512,0.9333,0.0,0.7
+Hazelnut,hazelnut,MVTec AD,CC BY-NC-SA 4.0,False,391,40,70,crack:18 cut:17 hole:18 print:17,1.0,0.9878,1.0,1.0,0.0,0.9444
+Leather hide,leather,MVTec AD,CC BY-NC-SA 4.0,False,245,32,92,color:19 cut:19 fold:17 glue:19 poke:18,1.0,0.9909,1.0,1.0,0.0,0.9375
+Metal nut,metal_nut,MVTec AD,CC BY-NC-SA 4.0,False,220,22,93,bent:25 color:22 flip:23 scratch:23,0.9966,0.9867,0.9831,0.9792,0.0,0.8542
+"Bracket, black",mpdd_bracket_black,MPDD,CC BY-NC-SA 4.0,False,289,32,47,hole:12 scratches:35,0.8258,0.9607,0.65,0.4583,0.0625,0.875
+"Bracket, brown",mpdd_bracket_brown,MPDD,CC BY-NC-SA 4.0,False,185,26,51,bend_and_parts_mismatch:17 parts_mismatch:34,0.9947,0.9389,0.9744,1.0,0.0769,0.9615
+"Bracket, white",mpdd_bracket_white,MPDD,CC BY-NC-SA 4.0,False,110,30,30,defective_painting:13 scratches:17,0.9,0.9618,0.8065,0.625,0.0,0.875
+Metal connector,mpdd_connector,MPDD,CC BY-NC-SA 4.0,False,128,30,14,parts_mismatch:14,0.9952,0.9888,0.9545,1.0,0.0667,
+Metal plate,mpdd_metal_plate,MPDD,CC BY-NC-SA 4.0,False,54,26,71,major_rust:14 scratches:34 total_rust:23,1.0,0.989,1.0,1.0,0.0,0.9444
+Metal tubes,mpdd_tubes,MPDD,CC BY-NC-SA 4.0,False,122,32,69,anomalous:69,0.8995,0.9899,0.7451,0.6286,0.0,
+Pharma tablet,pill,MVTec AD,CC BY-NC-SA 4.0,False,267,26,141,color:25 combined:17 contamination:21 crack:26 faulty_imprint:19 pill_type:9 scratch:24,0.9509,0.981,0.9419,0.9589,0.1538,0.6438
+Machine screw,screw,MVTec AD,CC BY-NC-SA 4.0,False,320,41,119,manipulated_front:24 scratch_head:24 scratch_neck:25 thread_side:23 thread_top:23,0.9383,0.9855,0.8659,0.8689,0.1429,0.8197
+Ceramic tile,tile,MVTec AD,CC BY-NC-SA 4.0,False,230,33,84,crack:17 glue_strip:18 gray_stroke:16 oil:18 rough:15,1.0,0.956,0.9833,0.9767,0.0,0.9535
+Toothbrush head,toothbrush,MVTec AD,CC BY-NC-SA 4.0,False,60,12,30,defective:30,0.925,0.9884,0.9048,0.9333,0.1667,
+Through-hole transistor,transistor,MVTec AD,CC BY-NC-SA 4.0,False,213,60,40,bent_lead:10 cut_lead:10 damaged_case:10 misplaced:10,0.9867,0.9623,0.92,0.8,0.0,0.85
+Candles (4 per image),visa_candle,VisA,CC BY 4.0,False,390,100,100,chunk_of_wax_missing:12 combined:13 damaged_corner_of_packaging:18 different_colour_spot:15 extra_wax_in_candle:9 foreign_particals_on_candle:12 wax_melded_out_of_the_candle:12 weird_candle_wick:9,0.9538,0.9909,0.8627,0.9231,0.2,0.5962
+Green capsules (many),visa_capsules,VisA,CC BY 4.0,False,354,60,100,bubble:30 combined:70,0.7,0.9864,0.625,0.58,0.3,0.82
+Cashew nut,visa_cashew,VisA,CC BY 4.0,False,345,50,100,burnt:10 combined:10 corner_or_edge_breakage:14 different_colour_spot:9 middle_breakage:6 same_colour_spot:10 small_holes:20 small_scratches:15 stuck_together:6,0.9476,0.99,0.7895,0.7059,0.04,0.4902
+Chewing gum,visa_chewinggum,VisA,CC BY 4.0,False,345,50,100,chunk_of_gum_missing:16 combined:43 corner_missing:13 scratches:9 similar_colour_spot:19,0.9816,0.9874,0.961,0.9423,0.0,0.6346
+Fryum snack,visa_fryum,VisA,CC BY 4.0,False,345,50,100,burnt:9 combined:13 corner_or_edge_breakage:8 different_colour_spot:14 fryum_stuck_together:20 middle_breakage:18 similar_colour_spot:12 small_scratches:6,0.9318,0.9421,0.8684,0.8627,0.12,0.4902
+"Macaroni (4, plain background)",visa_macaroni1,VisA,CC BY 4.0,False,390,100,100,chip_around_edge_and_corner:17 combined:20 different_colour_spot:15 similar_colour_spot:21 small_cracks:11 small_scratches:16,0.7871,0.9686,0.6961,0.7115,0.32,0.6154
+"Macaroni (4, textured background)",visa_macaroni2,VisA,CC BY 4.0,False,390,100,100,breakage_down_the_middle:1 color_spot_similar_to_the_object:23 combined:22 different_color_spot:12 small_chip_around_edge:19 small_cracks:7 small_scratches:16,0.6931,0.9352,0.6139,0.7059,0.48,0.4314
+PCB 1 (sensor board),visa_pcb1,VisA,CC BY 4.0,False,390,100,100,bent:14 combined:9 melt:46 missing:17 scratch:14,0.8981,0.9919,0.8317,0.8627,0.2,0.6863
+PCB 2 (sensor board),visa_pcb2,VisA,CC BY 4.0,False,390,100,100,bent:12 combined:9 melt:48 missing:17 scratch:14,0.8811,0.9772,0.8416,0.8235,0.14,0.6471
+PCB 3 (sensor board),visa_pcb3,VisA,CC BY 4.0,False,390,101,100,bent:19 combined:7 melt:38 missing:16 scratch:20,0.9138,0.9777,0.8039,0.6471,0.0392,0.5686
+PCB 4 (LED board),visa_pcb4,VisA,CC BY 4.0,False,390,101,100,burnt:2 combined:56 damage:7 extra:12 missing:19 scratch:2 wrong_place:2,0.9699,0.9797,0.9118,0.9216,0.098,0.5098
+Pipe fryum snack,visa_pipe_fryum,VisA,CC BY 4.0,False,345,50,100,burnt:15 combined:12 corner_and_edge_breakage:15 different_colour_spot:10 similar_colour_spot:20 small_scratches:18 stuck_together:10,0.9932,0.9911,0.9342,0.902,0.0,0.9412
+Wood panel,wood,MVTec AD,CC BY-NC-SA 4.0,False,247,19,60,color:8 combined:11 hole:10 liquid:10 scratch:21,0.9851,0.9373,0.9024,0.871,0.0,0.871
+Zipper,zipper,MVTec AD,CC BY-NC-SA 4.0,False,240,32,119,broken_teeth:19 combined:16 fabric_border:17 fabric_interior:16 rough:17 split_teeth:18 squeezed_teeth:16,0.9724,0.9813,0.9481,0.9672,0.125,0.7377

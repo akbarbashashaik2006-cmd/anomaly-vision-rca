@@ -1,0 +1,890 @@
+{
+  "bottle": {
+    "n_test": 83,
+    "n_defective": 63,
+    "image_auroc": 1.0,
+    "pixel_auroc": 0.9843286735992967,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 42,
+    "threshold_accuracy": 1.0,
+    "threshold_recall": 1.0,
+    "threshold_false_positive_rate": 0.0,
+    "pixel_f1": 0.7166974640996078,
+    "defect_type_accuracy": 0.71875,
+    "defect_type_n_holdout": 32,
+    "defect_type_classes": [
+      "broken_large",
+      "broken_small",
+      "contamination"
+    ],
+    "defect_type_confusion": [
+      [
+        4,
+        6,
+        0
+      ],
+      [
+        1,
+        9,
+        1
+      ],
+      [
+        1,
+        0,
+        10
+      ]
+    ],
+    "defect_type_chance": 0.3333333333333333
+  },
+  "cable": {
+    "n_test": 150,
+    "n_defective": 92,
+    "image_auroc": 0.9846326836581709,
+    "pixel_auroc": 0.982186948013324,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 76,
+    "threshold_accuracy": 0.9210526315789473,
+    "threshold_recall": 0.8936170212765957,
+    "threshold_false_positive_rate": 0.034482758620689655,
+    "pixel_f1": 0.6299462829158521,
+    "defect_type_accuracy": 0.7872340425531915,
+    "defect_type_n_holdout": 47,
+    "defect_type_classes": [
+      "bent_wire",
+      "cable_swap",
+      "combined",
+      "cut_inner_insulation",
+      "cut_outer_insulation",
+      "missing_cable",
+      "missing_wire",
+      "poke_insulation"
+    ],
+    "defect_type_confusion": [
+      [
+        6,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "defect_type_chance": 0.125
+  },
+  "capsule": {
+    "n_test": 132,
+    "n_defective": 109,
+    "image_auroc": 0.98603909054647,
+    "pixel_auroc": 0.9902397289238449,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 68,
+    "threshold_accuracy": 0.9411764705882353,
+    "threshold_recall": 0.9642857142857143,
+    "threshold_false_positive_rate": 0.16666666666666666,
+    "pixel_f1": 0.48216980703193385,
+    "defect_type_accuracy": 0.7321428571428571,
+    "defect_type_n_holdout": 56,
+    "defect_type_classes": [
+      "crack",
+      "faulty_imprint",
+      "poke",
+      "scratch",
+      "squeeze"
+    ],
+    "defect_type_confusion": [
+      [
+        9,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        9,
+        1,
+        1,
+        0
+      ],
+      [
+        3,
+        2,
+        6,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        3,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10
+      ]
+    ],
+    "defect_type_chance": 0.2
+  },
+  "carpet": {
+    "n_test": 117,
+    "n_defective": 89,
+    "image_auroc": 0.9843499197431782,
+    "pixel_auroc": 0.9901879209806144,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 61,
+    "threshold_accuracy": 0.9344262295081968,
+    "threshold_recall": 0.9574468085106383,
+    "threshold_false_positive_rate": 0.14285714285714285,
+    "pixel_f1": 0.5992946136393226,
+    "defect_type_accuracy": 0.8297872340425532,
+    "defect_type_n_holdout": 47,
+    "defect_type_classes": [
+      "color",
+      "cut",
+      "hole",
+      "metal_contamination",
+      "thread"
+    ],
+    "defect_type_confusion": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        8,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        4,
+        5
+      ]
+    ],
+    "defect_type_chance": 0.2
+  },
+  "grid": {
+    "n_test": 78,
+    "n_defective": 57,
+    "image_auroc": 0.9699248120300753,
+    "pixel_auroc": 0.9814426083493009,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 41,
+    "threshold_accuracy": 0.9512195121951219,
+    "threshold_recall": 0.9333333333333333,
+    "threshold_false_positive_rate": 0.0,
+    "pixel_f1": 0.40556318268746633,
+    "defect_type_accuracy": 0.7,
+    "defect_type_n_holdout": 30,
+    "defect_type_classes": [
+      "bent",
+      "broken",
+      "glue",
+      "metal_contamination",
+      "thread"
+    ],
+    "defect_type_confusion": [
+      [
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        2
+      ]
+    ],
+    "defect_type_chance": 0.2
+  },
+  "hazelnut": {
+    "n_test": 110,
+    "n_defective": 70,
+    "image_auroc": 1.0,
+    "pixel_auroc": 0.9878222512131786,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 56,
+    "threshold_accuracy": 1.0,
+    "threshold_recall": 1.0,
+    "threshold_false_positive_rate": 0.0,
+    "pixel_f1": 0.6368911973059574,
+    "defect_type_accuracy": 0.9444444444444444,
+    "defect_type_n_holdout": 36,
+    "defect_type_classes": [
+      "crack",
+      "cut",
+      "hole",
+      "print"
+    ],
+    "defect_type_confusion": [
+      [
+        8,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        9
+      ]
+    ],
+    "defect_type_chance": 0.25
+  },
+  "leather": {
+    "n_test": 124,
+    "n_defective": 92,
+    "image_auroc": 1.0,
+    "pixel_auroc": 0.9908872810351468,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 64,
+    "threshold_accuracy": 1.0,
+    "threshold_recall": 1.0,
+    "threshold_false_positive_rate": 0.0,
+    "pixel_f1": 0.3915840692473762,
+    "defect_type_accuracy": 0.9375,
+    "defect_type_n_holdout": 48,
+    "defect_type_classes": [
+      "color",
+      "cut",
+      "fold",
+      "glue",
+      "poke"
+    ],
+    "defect_type_confusion": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        8,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9
+      ]
+    ],
+    "defect_type_chance": 0.2
+  },
+  "metal_nut": {
+    "n_test": 115,
+    "n_defective": 93,
+    "image_auroc": 0.9965786901270772,
+    "pixel_auroc": 0.9866604584766518,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 59,
+    "threshold_accuracy": 0.9830508474576272,
+    "threshold_recall": 0.9791666666666666,
+    "threshold_false_positive_rate": 0.0,
+    "pixel_f1": 0.8345552022907251,
+    "defect_type_accuracy": 0.8541666666666666,
+    "defect_type_n_holdout": 48,
+    "defect_type_classes": [
+      "bent",
+      "color",
+      "flip",
+      "scratch"
+    ],
+    "defect_type_confusion": [
+      [
+        10,
+        0,
+        0,
+        3
+      ],
+      [
+        1,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        9
+      ]
+    ],
+    "defect_type_chance": 0.25
+  },
+  "pill": {
+    "n_test": 167,
+    "n_defective": 141,
+    "image_auroc": 0.9509001636661212,
+    "pixel_auroc": 0.9810117584365172,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 86,
+    "threshold_accuracy": 0.9418604651162791,
+    "threshold_recall": 0.958904109589041,
+    "threshold_false_positive_rate": 0.15384615384615385,
+    "pixel_f1": 0.7430140952694796,
+    "defect_type_accuracy": 0.6438356164383562,
+    "defect_type_n_holdout": 73,
+    "defect_type_classes": [
+      "color",
+      "combined",
+      "contamination",
+      "crack",
+      "faulty_imprint",
+      "pill_type",
+      "scratch"
+    ],
+    "defect_type_confusion": [
+      [
+        11,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        3,
+        1,
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        6,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        9,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        8,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        1,
+        0,
+        7
+      ]
+    ],
+    "defect_type_chance": 0.14285714285714285
+  },
+  "screw": {
+    "n_test": 160,
+    "n_defective": 119,
+    "image_auroc": 0.938307030129125,
+    "pixel_auroc": 0.9855008707991162,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 82,
+    "threshold_accuracy": 0.8658536585365854,
+    "threshold_recall": 0.8688524590163934,
+    "threshold_false_positive_rate": 0.14285714285714285,
+    "pixel_f1": 0.34937650722160474,
+    "defect_type_accuracy": 0.819672131147541,
+    "defect_type_n_holdout": 61,
+    "defect_type_classes": [
+      "manipulated_front",
+      "scratch_head",
+      "scratch_neck",
+      "thread_side",
+      "thread_top"
+    ],
+    "defect_type_confusion": [
+      [
+        11,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        10,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        13,
+        0,
+        0
+      ],
+      [
+        2,
+        3,
+        1,
+        5,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        11
+      ]
+    ],
+    "defect_type_chance": 0.2
+  },
+  "tile": {
+    "n_test": 117,
+    "n_defective": 84,
+    "image_auroc": 1.0,
+    "pixel_auroc": 0.9560285954112335,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 60,
+    "threshold_accuracy": 0.9833333333333333,
+    "threshold_recall": 0.9767441860465116,
+    "threshold_false_positive_rate": 0.0,
+    "pixel_f1": 0.6018935190866866,
+    "defect_type_accuracy": 0.9534883720930233,
+    "defect_type_n_holdout": 43,
+    "defect_type_classes": [
+      "crack",
+      "glue_strip",
+      "gray_stroke",
+      "oil",
+      "rough"
+    ],
+    "defect_type_confusion": [
+      [
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        7
+      ]
+    ],
+    "defect_type_chance": 0.2
+  },
+  "toothbrush": {
+    "n_test": 42,
+    "n_defective": 30,
+    "image_auroc": 0.925,
+    "pixel_auroc": 0.9883546166232482,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 21,
+    "threshold_accuracy": 0.9047619047619048,
+    "threshold_recall": 0.9333333333333333,
+    "threshold_false_positive_rate": 0.16666666666666666,
+    "pixel_f1": 0.5860862515866836
+  },
+  "transistor": {
+    "n_test": 100,
+    "n_defective": 40,
+    "image_auroc": 0.9866666666666666,
+    "pixel_auroc": 0.9622795971632654,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 50,
+    "threshold_accuracy": 0.92,
+    "threshold_recall": 0.8,
+    "threshold_false_positive_rate": 0.0,
+    "pixel_f1": 0.6089383932685039,
+    "defect_type_accuracy": 0.85,
+    "defect_type_n_holdout": 20,
+    "defect_type_classes": [
+      "bent_lead",
+      "cut_lead",
+      "damaged_case",
+      "misplaced"
+    ],
+    "defect_type_confusion": [
+      [
+        3,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "defect_type_chance": 0.25
+  },
+  "wood": {
+    "n_test": 79,
+    "n_defective": 60,
+    "image_auroc": 0.9850877192982456,
+    "pixel_auroc": 0.9372866505521162,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 41,
+    "threshold_accuracy": 0.9024390243902439,
+    "threshold_recall": 0.8709677419354839,
+    "threshold_false_positive_rate": 0.0,
+    "pixel_f1": 0.4168490056251938,
+    "defect_type_accuracy": 0.8709677419354839,
+    "defect_type_n_holdout": 31,
+    "defect_type_classes": [
+      "color",
+      "combined",
+      "hole",
+      "liquid",
+      "scratch"
+    ],
+    "defect_type_confusion": [
+      [
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        4,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        10
+      ]
+    ],
+    "defect_type_chance": 0.2
+  },
+  "zipper": {
+    "n_test": 151,
+    "n_defective": 119,
+    "image_auroc": 0.9724264705882353,
+    "pixel_auroc": 0.9813382852232723,
+    "threshold_mode": "tuned",
+    "threshold_eval_n": 77,
+    "threshold_accuracy": 0.948051948051948,
+    "threshold_recall": 0.9672131147540983,
+    "threshold_false_positive_rate": 0.125,
+    "pixel_f1": 0.4968472277249841,
+    "defect_type_accuracy": 0.7377049180327869,
+    "defect_type_n_holdout": 61,
+    "defect_type_classes": [
+      "broken_teeth",
+      "combined",
+      "fabric_border",
+      "fabric_interior",
+      "rough",
+      "split_teeth",
+      "squeezed_teeth"
+    ],
+    "defect_type_confusion": [
+      [
+        7,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        6
+      ]
+    ],
+    "defect_type_chance": 0.14285714285714285
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "btad_01": {
+    "n_test": 70,
+    "n_defective": 49,
+    "image_auroc": 0.9961127308066083,
+    "pixel_auroc": 0.9712847880410476,
+    "threshold_eval_n": 36,
+    "threshold_accuracy": 0.9444444444444444,
+    "threshold_recall": 0.92,
+    "threshold_false_positive_rate": 0.0,
+    "note": "held-out test images (not used for training or threshold tuning)"
+  },
+  "btad_02": {
+    "n_test": 230,
+    "n_defective": 200,
+    "image_auroc": 0.8796666666666667,
+    "pixel_auroc": 0.9665629416879022,
+    "threshold_eval_n": 115,
+    "threshold_accuracy": 0.8434782608695652,
+    "threshold_recall": 0.85,
+    "threshold_false_positive_rate": 0.2,
+    "note": "held-out test images (not used for training or threshold tuning)"
+  },
+  "btad_03": {
+    "n_test": 441,
+    "n_defective": 41,
+    "image_auroc": 0.9998780487804878,
+    "pixel_auroc": 0.9952830905951259,
+    "threshold_eval_n": 221,
+    "threshold_accuracy": 0.9909502262443439,
+    "threshold_recall": 0.9047619047619048,
+    "threshold_false_positive_rate": 0.0,
+    "note": "held-out test images (not used for training or threshold tuning)"
+  }
+}
