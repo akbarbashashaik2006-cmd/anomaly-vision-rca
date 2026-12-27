@@ -4,6 +4,21 @@ Upload a photo of an industrial part and six cooperating AI agents tell you **wh
 defect it is, which past defects look the same, the probable root cause, and what to do about it**, with a heatmap and a
 downloadable report. Everything runs locally on a laptop GPU (CPU also works, slower).
 
+## 🎬 Watch the demo (1:15)
+
+[![Play the demo video](docs/images/demo.jpg)](https://akbarbashashaik2006-cmd.github.io/?demo=anomaly)
+
+### One photo in. The defect, the cause and the next step out.
+
+Six AI agents work in order: find the defect, name it, look up similar past cases, rank the likely causes, suggest an
+action and write the report.
+
+- **89 %** of defects found and **94 %** of good parts passed, on **582** photos the models never saw
+- **36** product types, recognised automatically
+- Runs on a laptop, with no cloud service needed
+
+**[▶ Play the video](https://akbarbashashaik2006-cmd.github.io/?demo=anomaly)** · *Narrated by an AI voice (ElevenLabs).*
+
 ![Dashboard](docs/images/dashboard.jpg)
 
 *The dashboard, filled with demo history made by `scripts/seed_history.py`.*
